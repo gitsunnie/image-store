@@ -3,3 +3,6 @@
 ## Categories
 
 - [Hobby](Hobby/)
+- [Programming](Programming/)
+- [Study](Study/)
+- [Work](Work/)
