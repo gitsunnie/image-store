@@ -37,6 +37,8 @@
 | image-20261224180803 | 2026.12.24 | さよなら私のクラマー - Episide 7 - 漫画でボロ泣き | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224180803.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224180803.png> | さよなら私のクラマー - Episode 7, Volume 2 |
 | image-20261224190628 | 2026.12.24 | さよなら私のクラマー - 九谷 怜 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224190628.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224190628.png> | さよなら私のクラマー - Episode 10, Volume 3 |
 | image-20261224190629 | 2026.12.24 | さよなら私のクラマー - 菊池 類 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224190629.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224190629.png> | さよなら私のクラマー - Episode 10, Volume 3 |
+| image-20261224235725 | 2026.12.24 | さよなら私のクラマー - 岸 歩 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224235725.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224235725.png> | さよなら私のクラマー - Episode 7, Volume 2 |
+| image-20261224235726 | 2026.12.24 | さよなら私のクラマー - 御徒町 紀子 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224235726.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224235726.png> | さよなら私のクラマー - Episode 7, Volume 2 |
 
 ## Jerseys
 
