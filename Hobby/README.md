@@ -27,6 +27,9 @@
 | image-20261224172954 | 2026.12.24 | さよなら私のクラマー - Episode 6 ノンちゃんたちは土曜日の試合で21-0で負けて傷心中なんだから! | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172954.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172954.png> | - |
 | image-20261224172956 | 2026.12.24 | さよなら私のクラマー - Episode 6 痛ユニ 1 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172956.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172956.png> | - |
 | image-20261224172955 | 2026.12.24 | さよなら私のクラマー - Episode 6 痛ユニ 2 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172955.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224172955.png> | - |
+| image-20261224174517 | 2026.12.24 | さよなら私のクラマー - 谷 安昭 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174517.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174517.png> | さよなら私のクラマー - Episode 2, Volume 1 |
+| image-20261224174518 | 2026.12.24 | さよなら私のクラマー - 田勢 恵梨子 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174518.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174518.png> | さよなら私のクラマー - Episode 6, Volume 2 |
+| image-20261224174519 | 2026.12.24 | さよなら私のクラマー - 宮坂 真琴 | <img src="https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174519.png" width=100></img> | <https://raw.githubusercontent.com/gitsunnie/image-store/main/Hobby/Comic/image-20261224174519.png> | さよなら私のクラマー - Episode 6, Volume 2 |
 
 ## Jerseys
 
